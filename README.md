@@ -52,3 +52,10 @@ ao salvar o primeiro livro, caso ainda não exista.
 ## Autor
 
 Laura Fernandes Pinilha Vita
+
+## Referências
+
+- [Documentação oficial do Python](https://docs.python.org/pt-br/3/)
+- [Google Colab](https://colab.research.google.com/)
+- [Documentação do GitHub — Introdução ao Git](https://docs.github.com/pt/get-started/learning-to-code/getting-started-with-git)
+
