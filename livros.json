@@ -1,0 +1,32 @@
+[
+    {
+        "titulo": "Dom Casmurro ",
+        "autor": "Machado de Assis",
+        "ano": 1899,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "O Pequeno Príncipe",
+        "autor": "Antoine de Saint-Exupéry",
+        "ano": 1943,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "ano": 1949,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "O Hobbit",
+        "autor": "J. R. R. Tolkien",
+        "ano": 1937,
+        "disponivel": "Sim"
+    },
+    {
+        "titulo": "A Hora da Estrela ",
+        "autor": "Clarice Lispector",
+        "ano": 1977,
+        "disponivel": "Sim"
+    }
+]
